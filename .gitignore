@@ -1,0 +1,6 @@
+/src/build/
+/src/*.EXE
+/src/*.exe
+/src/hosttest
+/src/path_test
+__pycache__/

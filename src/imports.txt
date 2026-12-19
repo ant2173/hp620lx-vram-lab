@@ -1,0 +1,1 @@
+MessageBoxW ExitThread GetDC ReleaseDC CreateCompatibleDC CreateDIBSection SelectObject DeleteObject DeleteDC BitBlt GetDeviceCaps GetAsyncKeyState GetTickCount Sleep RegisterClassW CreateWindowExW ShowWindow UpdateWindow DestroyWindow DefWindowProcW PeekMessageW TranslateMessage DispatchMessageW GetForegroundWindow ClientToScreen SetKMode
